@@ -13,6 +13,6 @@ Diagrama de Sequência:
 Diagrama de Classes:
 
 ##Equipe
-@marielen
-@rodolfo-albuquerque
-@danielblue1
+* Marielen Ferreira - @marielen
+* Rodolfo Albuquerque - @rodolfo-albuquerque
+* Daniel Sá - @danielblue1
