@@ -1,6 +1,6 @@
-Venezuela wiki!
+#Venezuela wiki!
 
-# Artefatos do Projeto
+## Artefatos do Projeto
 
 Especificação de Requisitos: [Artefatos\Lista de Requisitos.docx](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Lista%20de%20Requisitos.docx)
 
@@ -12,7 +12,7 @@ Diagrama de Sequência:
 
 Diagrama de Classes:
 
-#Equipe
+##Equipe
 @marielen
 @rodolfo-albuquerque
 @danielblue1
