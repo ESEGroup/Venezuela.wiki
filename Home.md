@@ -1,0 +1,18 @@
+Venezuela wiki!
+
+# Artefatos do Projeto
+
+Especificação de Requisitos: [Artefatos\Lista de Requisitos.docx](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Lista%20de%20Requisitos.docx)
+
+Especificação dos Casos de Uso: [Artefatos\Especificação Casos de Uso](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Especifica%C3%A7%C3%A3o%20Casos%20de%20Uso.docx)
+
+Planejamento de Releases: [Artefatos\Planejamento de Release.xlsx](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Planejamento%20de%20Release.xlsx)
+
+Diagrama de Sequência:
+
+Diagrama de Classes:
+
+#Equipe
+@marielen
+@rodolfo-albuquerque
+@danielblue1
