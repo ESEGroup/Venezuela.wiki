@@ -13,6 +13,6 @@ Diagrama de Sequência:
 Diagrama de Classes:
 
 ##Equipe
-* Marielen Ferreira - @marielen
-* Rodolfo Albuquerque - @rodolfo-albuquerque
-* Daniel Sá - @danielblue1
+* Marielen Ferreira - [@marielen](https://github.com/marielen/)
+* Rodolfo Albuquerque - [@rodolfo-albuquerque](https://github.com/rodolfo-albuquerque)
+* Daniel Sá - [@danielblue1](https://github.com/danielblue1)
