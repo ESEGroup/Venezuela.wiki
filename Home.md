@@ -16,3 +16,6 @@ Diagrama de Classes:
 * Marielen Ferreira - [@marielen](https://github.com/marielen/)
 * Rodolfo Albuquerque - [@rodolfo-albuquerque](https://github.com/rodolfo-albuquerque)
 * Daniel Sá - [@danielblue1](https://github.com/danielblue1)
+
+##Documentação
+Django - [https://tutorial.djangogirls.org/pt/django/](https://tutorial.djangogirls.org/pt/django/)
