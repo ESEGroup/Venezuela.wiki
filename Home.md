@@ -4,7 +4,7 @@
 
 Especificação de Requisitos: [Venezuela\Artefatos\Lista de Requisitos.docx](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Lista%20de%20Requisitos.docx)
 
-Especificação dos Casos de Uso: [Venezuela\Artefatos\Especificação Casos de Uso](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Especifica%C3%A7%C3%A3o%20Casos%20de%20Uso.docx)
+Especificação dos Casos de Uso: [Venezuela\Artefatos\Especificação Casos de Uso.docx](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Especifica%C3%A7%C3%A3o%20Casos%20de%20Uso.docx)
 
 Planejamento de Releases: [Venezuela\Artefatos\Planejamento de Release.xlsx](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Planejamento%20de%20Release.xlsx)
 
