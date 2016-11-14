@@ -8,7 +8,7 @@ Especificação dos Casos de Uso: [Venezuela\Artefatos\Especificação Casos de 
 
 Planejamento de Releases: [Venezuela\Artefatos\Planejamento de Release.xlsx](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Planejamento%20de%20Release.xlsx)
 
-Diagrama de Sequência:
+Diagrama de Sequência: [Venezuela\Artefatos\Diagramas de Sequência](https://github.com/ESEGroup/Venezuela/tree/develop/Artefatos/Diagramas%20de%20Sequ%C3%AAncia)
 
 Diagrama de Classes:
 
