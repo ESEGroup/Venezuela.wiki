@@ -10,7 +10,7 @@ Planejamento de Releases: [Venezuela\Artefatos\Planejamento de Release.pdf](http
 
 Diagrama de Sequência: [Venezuela\Artefatos\Diagramas de Sequência](https://github.com/ESEGroup/Venezuela/tree/develop/Artefatos/Diagramas%20de%20Sequ%C3%AAncia)
 
-Diagrama de Classes: [Venezuela\Artefatos\Diagrama de Classes.pdf](https://github.com/ESEGroup/Venezuela/blob/develop/Artefatos/Diagrama%20de%20Classes.pdf)
+Diagrama de Classes: [Venezuela\Artefatos\Diagrama de Classes.pdf](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Diagrama%20de%20Classes.pdf) 
 
 Demonstração: [Video](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Demonstração.mp4) 
 
