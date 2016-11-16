@@ -12,7 +12,7 @@ Diagrama de Sequência: [Venezuela\Artefatos\Diagramas de Sequência](https://gi
 
 Diagrama de Classes: [Venezuela\Artefatos\Diagrama de Classes.pdf](https://github.com/ESEGroup/Venezuela/blob/develop/Artefatos/Diagrama%20de%20Classes.pdf)
 
-Demonstração: [Video](https://github.com/ESEGroup/Venezuela/blob/develop/Artefatos/Demonstra%C3%A7%C3%A3o.mp4)
+Demonstração: [Video](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Demonstração.mp4) 
 
 ##Equipe
 * Marielen Ferreira - [@marielen](https://github.com/marielen/)
