@@ -7,6 +7,8 @@ Acesse o diretório Venezuela\Code através do prompt de comando e digite:
 
 2º Passo: Rodar o servidor
 --
+Entrar no diretório: Venezuela\Code\sosufrj
+
 No prompt de comando digite:
 `python manage.py runserver`
 
