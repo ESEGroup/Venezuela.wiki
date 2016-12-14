@@ -12,6 +12,8 @@ Diagrama de Sequência: [Venezuela\Artefatos\Diagramas de Sequência](https://gi
 
 Diagrama de Classes: [Venezuela\Artefatos\Diagrama de Classes.pdf](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Diagrama%20de%20Classes.pdf) 
 
+Teste: [Venezuela\Artefatos\Testes](https://github.com/ESEGroup/Venezuela/tree/master/Artefatos/Testes)
+
 Demonstração: [Video](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Demonstração.mp4) 
 
 ##Equipe
