@@ -19,9 +19,9 @@ Demonstração: [Video](https://github.com/ESEGroup/Venezuela/blob/master/Artefa
 Apresentação: [Venezuela\Artefatos\Apresentação Final](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Apresenta%C3%A7%C3%A3o%20Final.pdf)
 
 ##Equipe
+* Daniel Sá - [@danielblue1](https://github.com/danielblue1)
 * Marielen Ferreira - [@marielen](https://github.com/marielen/)
 * Rodolfo Albuquerque - [@rodolfo-albuquerque](https://github.com/rodolfo-albuquerque)
-* Daniel Sá - [@danielblue1](https://github.com/danielblue1)
 
 ##Documentação
 Django - [https://tutorial.djangogirls.org/pt/django/](https://tutorial.djangogirls.org/pt/django/)
