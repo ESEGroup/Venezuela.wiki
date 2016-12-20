@@ -16,6 +16,8 @@ Teste: [Venezuela\Artefatos\Testes](https://github.com/ESEGroup/Venezuela/tree/m
 
 Demonstração: [Video](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Demonstração.mp4) 
 
+Apresentação: [Venezuela\Artefatos\Apresentação Final](https://github.com/ESEGroup/Venezuela/blob/master/Artefatos/Apresenta%C3%A7%C3%A3o%20Final.pdf)
+
 ##Equipe
 * Marielen Ferreira - [@marielen](https://github.com/marielen/)
 * Rodolfo Albuquerque - [@rodolfo-albuquerque](https://github.com/rodolfo-albuquerque)
